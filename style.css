@@ -1,0 +1,97 @@
+/* Navbar background */
+.navbar {
+    background-color: #0d6efd; /* Blue */
+}
+
+/* Navbar text */
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: white !important;
+    font-weight: 500;
+}
+
+/* Hover effect */
+.navbar .nav-link:hover {
+    color: #ffc107 !important; /* Yellow */
+}
+
+/* Dropdown style */
+.dropdown-menu {
+    border-radius: 10px;
+}
+
+/* Dropdown hover */
+.dropdown-item:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+
+footer a:hover {
+    color: #ffc107 !important;
+}
+ /* Slider */
+        .carousel-item img {
+            height: 750px;
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background: rgba(0,0,0,0.5);
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Cards */
+        .card img {
+            height: 220px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+
+/* detail page*/
+        .detail-box {
+    margin-top: 50px;
+}
+
+.detail-img {
+    width: 70%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detail-text h2 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.detail-text p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+
+/* Home card*/
+
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+    transition: 0.4s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}

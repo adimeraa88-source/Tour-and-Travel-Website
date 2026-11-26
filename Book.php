@@ -4,10 +4,7 @@ include 'Database.php';
 include 'header.php';
 ?>
 
-<h3 class="text-center">
-Welcome to Kabdink Tour and Travel 
-<b><?php echo $_SESSION['username'] ?? ''; ?></b>!
-</h3>
+
 <?php
 /* ================= CHECK LOGIN ================= */
 if (!isset($_SESSION['user_id']) || !isset($_SESSION['user'])) {

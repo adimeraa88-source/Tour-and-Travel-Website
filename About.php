@@ -58,7 +58,7 @@ body {
 
 <!-- HERO -->
 <div class="hero">
-    <h1>About Kabdink TravelSite</h1>
+    <h1>About Dink TravelSite</h1>
     <p>Your trusted partner for exploring Ethiopia’s beauty</p>
 </div>
 
@@ -68,7 +68,7 @@ body {
     <div class="text-center mb-5">
         <h2 class="section-title">Who We Are</h2>
         <p class="text-muted">
-            Kabdink TravelSite is a growing Ethiopian tourism platform dedicated to connecting travelers with the most beautiful destinations in Ethiopia. For the past <b>2 years</b>, we have successfully organized and supported tours across major destinations including Gondar, Lalibela, Harar, Afar (Dallol & Erta Ale), Omo Valley, and many more cultural and natural attractions. Our focus is to provide safe, affordable, and unforgettable travel experiences for both local and international tourists.
+            Dink TravelSite is a growing Ethiopian tourism platform dedicated to connecting travelers with the most beautiful destinations in Ethiopia. For the past <b>2 years</b>, we have successfully organized and supported tours across major destinations including Gondar, Lalibela, Harar, Afar (Dallol & Erta Ale), Omo Valley, and many more cultural and natural attractions. Our focus is to provide safe, affordable, and unforgettable travel experiences for both local and international tourists.
         </p>
     </div>
 
